@@ -1,2 +1,2 @@
 # Akinator
-This is a repository with a  Akinator  game that i made to have a convosation with you!!!!!!!
+This program is an interactive conversation that changes based on the user’s responses. It asks questions, reacts differently, and follows paths with conditional statements and loops.
